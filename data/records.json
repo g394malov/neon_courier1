@@ -1,0 +1,26 @@
+[
+  {
+    "score": 4420,
+    "name": "MALOVMAXIM",
+    "level": 3,
+    "won": true,
+    "seconds": 94,
+    "date": "08.12.2026"
+  },
+  {
+    "score": 2840,
+    "name": "PLAYER",
+    "level": 3,
+    "won": false,
+    "seconds": 75,
+    "date": "08.12.2026"
+  },
+  {
+    "score": 1045,
+    "name": "PLAYER",
+    "level": 2,
+    "won": false,
+    "seconds": 32,
+    "date": "08.12.2026"
+  }
+]
